@@ -1,1 +1,1 @@
-Releases de Palantir
+Releases de NexoTv
